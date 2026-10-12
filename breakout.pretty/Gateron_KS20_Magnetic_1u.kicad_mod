@@ -8,7 +8,7 @@
 	(property "Reference" "SW**"
 		(at 0 -8.5 0)
 		(layer "F.SilkS")
-		(uuid "9e0083c2-127a-42b5-9b34-f8c74b452282")
+		(uuid "3fee726e-5561-4db7-8cbf-7582fac02209")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "Gateron_KS20_HE"
 		(at 0 8.5 0)
 		(layer "F.Fab")
-		(uuid "3b1c399e-c055-41a4-a171-ab6624b9dfc0")
+		(uuid "80494a61-d543-49cf-9aa4-bb9f1227583a")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "648334c4-48ab-4d7b-824e-0914499f5ba7")
+		(uuid "7b270c9f-b27e-424c-8122-a7a4eefee02a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3599b0d2-a6b8-4473-ab5a-74ff21515b8c")
+		(uuid "6940d9a6-ebeb-43ea-bcf4-e48b1c0af8e3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59,7 +59,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "32a11171-8f43-4813-8251-eab45407461a")
+		(uuid "4ee337d5-1cef-4b81-a83b-2f06bbde1f9c")
 	)
 	(fp_line
 		(start -7.2 -7.2)
@@ -69,7 +69,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "89422c85-0cfe-4f92-b152-18dd85cbbf3f")
+		(uuid "1d4caf91-edda-4bf9-ab29-05343c6a2318")
 	)
 	(fp_line
 		(start -7.2 7.2)
@@ -79,7 +79,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "ebc2b056-6cc6-4451-bde6-28892157e96e")
+		(uuid "9532cdb8-7429-42bb-a590-c842d6873adf")
 	)
 	(fp_line
 		(start -7.2 7.2)
@@ -89,7 +89,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "c3ae8a42-b898-4c3b-88f0-5b26ed0322db")
+		(uuid "d4aa21ba-8660-4882-b6b9-7a4444499805")
 	)
 	(fp_line
 		(start 7.2 -7.2)
@@ -99,7 +99,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "9c237f5a-0015-4653-af95-527e1e52e63c")
+		(uuid "d3039201-15a0-4050-8d3a-db1f6266dcd6")
 	)
 	(fp_line
 		(start 7.2 -7.2)
@@ -109,7 +109,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "29063d0f-0247-4dc8-9c5e-4c622f8a7d19")
+		(uuid "2357cfb7-0d55-4d0f-a1fe-c863913f4315")
 	)
 	(fp_line
 		(start 7.2 7.2)
@@ -119,7 +119,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "53d32275-8bbf-4ac8-9af8-465cee3b44cf")
+		(uuid "aa9599de-3a7d-4411-92cc-4cca243fa487")
 	)
 	(fp_line
 		(start 7.2 7.2)
@@ -129,7 +129,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "75682f09-c5c3-4fc5-b980-79dc8f411779")
+		(uuid "b6ae6ca6-82d5-4919-b106-34069c6b5776")
 	)
 	(fp_rect
 		(start -9.525 -9.525)
@@ -140,18 +140,18 @@
 		)
 		(fill no)
 		(layer "Dwgs.User")
-		(uuid "7f91abf1-146d-4a81-8870-3056a8b2170b")
+		(uuid "c714c43b-f416-4a6b-94d2-32b486db5014")
 	)
 	(fp_rect
-		(start -9.525 -9.525)
-		(end 9.525 9.525)
+		(start -7.5 -7.5)
+		(end 7.5 7.5)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "dec25fd3-4afb-4fbb-8376-b7b706040c44")
+		(uuid "54ce4ab8-2fed-4e76-9e0b-b5d873dc7d80")
 	)
 	(fp_line
 		(start -0.75 0)
@@ -161,7 +161,7 @@
 			(type default)
 		)
 		(layer "F.Fab")
-		(uuid "2837857a-1ce9-4b5d-b983-f1bc15515a4d")
+		(uuid "f6986c55-5f08-438a-89a5-cb38a25b88ff")
 	)
 	(fp_line
 		(start 0 -0.75)
@@ -171,7 +171,7 @@
 			(type default)
 		)
 		(layer "F.Fab")
-		(uuid "382d5433-a09d-48fd-85df-14a271cf0f16")
+		(uuid "d3aa6954-5885-43e6-816d-c7c26ba9faf6")
 	)
 	(fp_rect
 		(start -7 -7)
@@ -182,7 +182,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "68f10702-df73-4b01-a210-4ff4616ba365")
+		(uuid "a723bd58-a5ff-4808-8c30-22e38411b596")
 	)
 	(fp_rect
 		(start -7 -7)
@@ -193,26 +193,27 @@
 		)
 		(fill no)
 		(layer "User.1")
-		(uuid "080e7ac0-3c9a-490d-8128-0810246d640c")
+		(uuid "71b9b3d6-4d3f-41e3-9854-ea11c3d0472a")
 	)
 	(pad "" np_thru_hole circle
 		(at -5.08 0)
 		(size 1.7 1.7)
 		(drill 1.7)
 		(layers "*.Cu" "*.Mask")
-		(uuid "d514c165-9c3c-4f6b-8b88-506afd13312a")
+		(uuid "485bfc4c-a027-4db3-aea8-3782db105ccd")
 	)
 	(pad "" np_thru_hole circle
 		(at 5.08 0)
 		(size 1.7 1.7)
 		(drill 1.7)
 		(layers "*.Cu" "*.Mask")
-		(uuid "0f15bd65-df10-4d1c-b11e-df60ea6201fb")
+		(uuid "a6f86bc9-32be-4dc7-a03b-39f00de5ed92")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/3d/Gateron KS-20 Magnetic Hall Sensor Switch KS-20T-20210922.stp"
+		(opacity 0.1300)
 		(offset
-			(xyz -26.5 0 20)
+			(xyz -26.5 0 12)
 		)
 		(scale
 			(xyz 1 1 1)
