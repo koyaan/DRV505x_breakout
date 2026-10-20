@@ -7,8 +7,9 @@
 	(title_block
 		(title "DRV505x breakout")
 		(date "2026-10-12")
-		(rev "0.1")
+		(rev "0.3")
 		(company "koyaan industries")
+		(comment 1 "panel version")
 	)
 	(lib_symbols
 		(symbol "+3.3V_1"
@@ -1516,7 +1517,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 83.82 114.3 0)
 			(hide yes)
 			(show_name no)
