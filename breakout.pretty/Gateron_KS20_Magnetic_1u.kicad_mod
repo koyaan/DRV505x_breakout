@@ -1,0 +1,224 @@
+(footprint "Gateron_KS20_Magnetic_1u"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Gateron KS-20 magnetic (Hall effect) switch, plate mount, 2x d1.70 locating pegs at 10.16 mm pitch, no centre post. Plate cutout 14.00 (+0.03/-0.02) on User.1, plate 1.50 mm. Hall sensor placed separately at footprint origin.")
+	(tags "keyboard switch hall effect magnetic gateron KS-20 1u")
+	(property "Reference" "SW**"
+		(at 0 -8.5 0)
+		(layer "F.SilkS")
+		(uuid "9e0083c2-127a-42b5-9b34-f8c74b452282")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Gateron_KS20_HE"
+		(at 0 8.5 0)
+		(layer "F.Fab")
+		(uuid "3b1c399e-c055-41a4-a171-ab6624b9dfc0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "648334c4-48ab-4d7b-824e-0914499f5ba7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3599b0d2-a6b8-4473-ab5a-74ff21515b8c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.2 -7.2)
+		(end -7.2 -6.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "32a11171-8f43-4813-8251-eab45407461a")
+	)
+	(fp_line
+		(start -7.2 -7.2)
+		(end -6.2 -7.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "89422c85-0cfe-4f92-b152-18dd85cbbf3f")
+	)
+	(fp_line
+		(start -7.2 7.2)
+		(end -7.2 6.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ebc2b056-6cc6-4451-bde6-28892157e96e")
+	)
+	(fp_line
+		(start -7.2 7.2)
+		(end -6.2 7.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c3ae8a42-b898-4c3b-88f0-5b26ed0322db")
+	)
+	(fp_line
+		(start 7.2 -7.2)
+		(end 6.2 -7.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9c237f5a-0015-4653-af95-527e1e52e63c")
+	)
+	(fp_line
+		(start 7.2 -7.2)
+		(end 7.2 -6.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "29063d0f-0247-4dc8-9c5e-4c622f8a7d19")
+	)
+	(fp_line
+		(start 7.2 7.2)
+		(end 6.2 7.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "53d32275-8bbf-4ac8-9af8-465cee3b44cf")
+	)
+	(fp_line
+		(start 7.2 7.2)
+		(end 7.2 6.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "75682f09-c5c3-4fc5-b980-79dc8f411779")
+	)
+	(fp_rect
+		(start -9.525 -9.525)
+		(end 9.525 9.525)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "7f91abf1-146d-4a81-8870-3056a8b2170b")
+	)
+	(fp_rect
+		(start -9.525 -9.525)
+		(end 9.525 9.525)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "dec25fd3-4afb-4fbb-8376-b7b706040c44")
+	)
+	(fp_line
+		(start -0.75 0)
+		(end 0.75 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2837857a-1ce9-4b5d-b983-f1bc15515a4d")
+	)
+	(fp_line
+		(start 0 -0.75)
+		(end 0 0.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "382d5433-a09d-48fd-85df-14a271cf0f16")
+	)
+	(fp_rect
+		(start -7 -7)
+		(end 7 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "68f10702-df73-4b01-a210-4ff4616ba365")
+	)
+	(fp_rect
+		(start -7 -7)
+		(end 7 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "User.1")
+		(uuid "080e7ac0-3c9a-490d-8128-0810246d640c")
+	)
+	(pad "" np_thru_hole circle
+		(at -5.08 0)
+		(size 1.7 1.7)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d514c165-9c3c-4f6b-8b88-506afd13312a")
+	)
+	(pad "" np_thru_hole circle
+		(at 5.08 0)
+		(size 1.7 1.7)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(uuid "0f15bd65-df10-4d1c-b11e-df60ea6201fb")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/Gateron KS-20 Magnetic Hall Sensor Switch KS-20T-20210922.stp"
+		(offset
+			(xyz -26.5 0 20)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -180 -0 -90)
+		)
+	)
+)
